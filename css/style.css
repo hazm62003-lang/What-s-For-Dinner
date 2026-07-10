@@ -653,3 +653,120 @@ body {
 
 
 }
+
+
+.ingredients-box {
+    background-color: #FFF9EC;
+    padding: 25px;
+    border-radius: 20px;
+    height: 25rem;
+    overflow-y: auto;
+    margin-top: 25px;
+}
+
+
+.ingredient-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+
+.ingredient-item span {
+    width: 35px;
+    height: 35px;
+    background-color: #FF6900;
+    color: white;
+    font-weight: 700;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.ingredient-item p {
+    margin: 0;
+    color: #364153;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+
+
+
+.instructions-box {
+
+    padding-top: 25px;
+    height: 28rem;
+    overflow-y: auto;
+
+}
+
+
+
+.instruction-item {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 25px;
+
+}
+
+
+
+.instruction-item span {
+
+    width: 55px;
+    height: 55px;
+    background-color: #FF6900;
+    color: white;
+    font-weight: 900;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+}
+
+
+
+.instruction-item p {
+
+    background-color: #FFF9EC;
+    padding: 18px;
+    border-radius: 15px;
+
+    color: #4A5565;
+    line-height: 1.6;
+
+    margin: 0;
+
+    width: 100%;
+
+}
+
+
+
+
+.ingredients-box::-webkit-scrollbar,
+.instructions-box::-webkit-scrollbar {
+
+    width: 7px;
+
+}
+
+
+.ingredients-box::-webkit-scrollbar-thumb,
+.instructions-box::-webkit-scrollbar-thumb {
+
+    background-color: #FF6900;
+    border-radius: 10px;
+
+}
