@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/bootstrap/CSS/bootstrap.min.css">
+    <!-- رابط مكتبة Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+   <header id="demo">
+
+    <div class="container recipe-container">
+
+        <div class="row recipe-row">
+
+
+            <!-- IMAGE SIDE -->
+            <div class="col-lg-6">
+
+                <div class="recipe-image-box">
+
+
+                    <div class="rating-box">
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <span class="Number">
+                            4.9
+                        </span>
+
+                        <span class="reviews">
+                            (478 reviews)
+                        </span>
+
+                    </div>
+
+
+
+                    <img class="recipe-img"
+                    src="${resipes[number].img}"
+                    alt="Meal">
+
+
+
+
+
+                    <div class="info-bar">
+
+
+                        <div class="info-item">
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            <span>
+                                Prep Time
+                            </span>
+
+                            <b>
+                                30 min
+                            </b>
+
+                        </div>
+
+
+
+
+                        <div class="info-item">
+
+                            <i class="fa-solid fa-fire-burner"></i>
+
+                            <span>
+                                Cook Time
+                            </span>
+
+                            <b>
+                                90 min
+                            </b>
+
+                        </div>
+
+
+
+
+
+                        <div class="info-item">
+
+                            <i class="fa-solid fa-users"></i>
+
+                            <span>
+                                Servings
+                            </span>
+
+                            <b>
+                                4 people
+                            </b>
+
+                        </div>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+            <!-- DETAILS SIDE -->
+
+            <div class="col-lg-6">
+
+
+                <div class="recipe-details">
+
+
+                    <div class="top-area">
+
+
+                        <div>
+
+
+                            <div class="tags">
+
+                                <span class="Intermediate">
+                                    Intermediate
+                                </span>
+
+
+                                <span class="Italian">
+                                    Italian
+                                </span>
+
+
+                            </div>
+
+
+
+
+                            <div class="Lasagna">
+
+
+                                <h4>
+                                    ${resipes[number].name}
+                                </h4>
+
+
+                                <p>
+                                    ${resipes[number].dec}
+                                </p>
+
+
+                            </div>
+
+
+
+                        </div>
+
+
+
+
+
+                        <div class="actions">
+
+
+                            <i class="fa-solid  fa-bookmark"></i>
+
+
+                            <i class="fa-solid fa-share-nodes"></i>
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <div class="warning-box">
+
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+
+                        <div>
+
+
+                            <h6>
+                                Extended Preparation Time
+                            </h6>
+
+
+                            <p>
+                                This recipe requires more than 45 minutes to prepare. Plan accordingly!
+                            </p>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <!-- TABS -->
+
+
+                    <ul class="nav nav-tabs custom-tabs">
+
+
+                        <li class="nav-item">
+
+                            <button 
+                            class="nav-link active"
+                            data-bs-toggle="tab"
+                            data-bs-target="#home-tab-pane">
+
+                                <i class="fa-solid fa-list-check"></i>
+                                Ingredients
+
+                            </button>
+
+                        </li>
+
+
+
+
+                        <li class="nav-item">
+
+                            <button 
+                            class="nav-link"
+                            data-bs-toggle="tab"
+                            data-bs-target="#profile-tab-pane">
+
+
+                                <i class="fa-solid fa-book-open"></i>
+                                Instructions
+
+
+                            </button>
+
+
+                        </li>
+
+
+
+
+
+                        <li class="nav-item">
+
+
+                            <button 
+                            class="nav-link"
+                            data-bs-toggle="tab"
+                            data-bs-target="#contact-tab-pane">
+
+
+                                <i class="fa-solid fa-chart-pie"></i>
+                                Nutrition
+
+
+                            </button>
+
+
+                        </li>
+
+
+
+                    </ul>
+
+
+
+
+
+
+
+
+
+                    <div class="tab-content">
+
+
+
+
+
+                        <!-- INGREDIENTS -->
+
+
+                        <div class="tab-pane fade show active"
+                        id="home-tab-pane">
+
+
+                            <div class="ingredients-box">
+
+
+                                ${cartona}
+
+
+                            </div>
+
+
+                        </div>
+
+
+
+
+
+
+
+
+                        <!-- INSTRUCTIONS -->
+
+
+                        <div class="tab-pane fade instructions-box"
+                        id="profile-tab-pane">
+
+
+                            ${cartonaTow}
+
+
+                        </div>
+
+
+
+
+
+
+
+
+
+                        <!-- NUTRITION -->
+
+
+                        <div class="tab-pane fade"
+                        id="contact-tab-pane">
+
+
+                            <div class="nutrition-grid">
+
+
+                                <div>
+
+                                    <div class="nutrition-item">
+                                        Calories : 680 kcal
+                                    </div>
+
+
+                                    <div class="nutrition-item">
+                                        Carbohydrates : 52g
+                                    </div>
+
+
+                                    <div class="nutrition-item">
+                                        Fiber : 3g
+                                    </div>
+
+
+                                </div>
+
+
+
+
+
+                                <div>
+
+
+                                    <div class="nutrition-item">
+                                        Protein : 48g
+                                    </div>
+
+
+                                    <div class="nutrition-item">
+                                        Fat : 22g
+                                    </div>
+
+
+                                    <div class="nutrition-item">
+                                        Sodium : 1180mg
+                                    </div>
+
+
+                                </div>
+
+
+                            </div>
+
+
+
+                        </div>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <button class="bt"
+                    onclick="updata()">
+
+                        Try Another Recipe
+
+                    </button>
+
+
+
+
+                </div>
+
+
+            </div>
+
+
+
+        </div>
+
+
+    </div>
+
+
+</header>
+
+
+
+
+    <script src="./css/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- <script src="js/index.js"></script> -->
+    <script src="js/index.js"></script>
+</body>
+
+</html>
